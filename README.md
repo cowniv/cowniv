@@ -37,6 +37,9 @@ I'm a **software engineer** with a passion for turning **AI** into products peop
 
 ![Claude API](https://img.shields.io/badge/Claude_API-325974?style=for-the-badge&logo=anthropic&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-325974?style=for-the-badge&logo=anthropic&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-325974?style=for-the-badge)
+![Cursor](https://img.shields.io/badge/Cursor-325974?style=for-the-badge&logo=cursor&logoColor=white)
+![Orca](https://img.shields.io/badge/Orca-325974?style=for-the-badge)
 ![Agent Design](https://img.shields.io/badge/Agent_Design-325974?style=for-the-badge)
 ![RAG](https://img.shields.io/badge/RAG-325974?style=for-the-badge)
 ![ElevenLabs](https://img.shields.io/badge/ElevenLabs-325974?style=for-the-badge&logo=elevenlabs&logoColor=white)
@@ -63,6 +66,7 @@ I'm a **software engineer** with a passion for turning **AI** into products peop
 ![Express](https://img.shields.io/badge/Express-325974?style=for-the-badge&logo=express&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-325974?style=for-the-badge&logo=fastapi&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-325974?style=for-the-badge&logo=postgresql&logoColor=white)
+![Neon](https://img.shields.io/badge/Neon-325974?style=for-the-badge&logo=neon&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-325974?style=for-the-badge&logo=mysql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-325974?style=for-the-badge&logo=supabase&logoColor=white)
 
