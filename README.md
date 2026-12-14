@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/banner.png" width="100%" alt="Claude Monet's water lilies at night, with a painted jasmine" /></p>
+<p align="center"><img src="./assets/hero.svg" width="100%" alt="A painted jasmine drifting over Claude Monet's water lilies at night" /></p>
 
 <h1 align="center">Hi there! 👋 I'm Jasmin Ivy Fedilo</h1>
 
@@ -28,6 +28,43 @@ I'm a **software engineer** with a passion for turning **AI** into products peop
 - Build AI products that people actually use
 - Keep teaching through courses and talks
 - Give back to the tech community
+
+<p align="center"><img src="./assets/flower.svg" width="26" alt="" /></p>
+
+## 🖼️ Selected Work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://cuekoo-ai.com"><img src="./assets/cuekoo.webp" width="100%" alt="Cuekoo" /></a>
+<p><b><a href="https://cuekoo-ai.com">Cuekoo</a></b><br>A desktop AI copilot that answers from your own notes and documents<br><sub><em>Co-founder and software engineer</em></sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://yachatdac.com.au"><img src="./assets/yachatdac.webp" width="100%" alt="YACHATDAC" /></a>
+<p><b><a href="https://yachatdac.com.au">YACHATDAC</a></b><br>Website for an Aboriginal cultural heritage and tourism corporation in Queensland<br><sub><em>Lead engineer</em></sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.proyekto.tech"><img src="./assets/proyekto.webp" width="100%" alt="Proyekto" /></a>
+<p><b><a href="https://www.proyekto.tech">Proyekto</a></b><br>A work-delivery platform for clients and freelancers<br><sub><em>Full-stack and AI engineer</em></sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://devcon.plus"><img src="./assets/devcon.webp" width="100%" alt="DEVCON Plus" /></a>
+<p><b><a href="https://devcon.plus">DEVCON Plus</a></b><br>DEVCON Philippines' centralized app<br><sub><em>Product designer and frontend developer</em></sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.imheretravels.com"><img src="./assets/imheretravels.webp" width="100%" alt="ImHereTravels" /></a>
+<p><b><a href="https://www.imheretravels.com">ImHereTravels</a></b><br>A travel booking platform with installment payments and automated emails<br><sub><em>Product planning and AI-assisted development</em></sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://microbit-ami.vercel.app"><img src="./assets/ami.webp" width="100%" alt="Ami" /></a>
+<p><b><a href="https://microbit-ami.vercel.app">Ami</a></b><br>An AI lab copilot for micro:bit learners, voted top team at Amihan FDE Academy<br><sub><em>Product, brand and pitch</em></sub></p>
+</td>
+</tr>
+</table>
 
 <p align="center"><img src="./assets/flower.svg" width="26" alt="" /></p>
 
@@ -92,16 +129,6 @@ I'm a **software engineer** with a passion for turning **AI** into products peop
 
 <p align="center"><img src="./assets/flower.svg" width="26" alt="" /></p>
 
-## 🖼️ Selected Work
-
-| Project | What it is | My part |
-| --- | --- | --- |
-| **[Cuekoo](https://cuekoo-ai.com)** | A desktop AI copilot that answers from your own notes and documents | Co-founder and software engineer |
-| **[YACHATDAC](https://yachatdac.com.au)** | Website for an Aboriginal cultural heritage and tourism corporation in Queensland | Lead engineer |
-| **[Proyekto](https://www.proyekto.tech)** | A work-delivery platform for clients and freelancers | Frontend and AI engineer |
-| **[DEVCON Plus](https://devcon.plus)** | DEVCON Philippines' centralized app | Product designer and frontend developer |
-
-<p align="center"><img src="./assets/flower.svg" width="26" alt="" /></p>
 
 ## 🏅 Certifications and Wins
 
